@@ -10,6 +10,7 @@
       "products": [
         {
           "asin": "B08KT2Z93D",
+          "slug": "eos",
           "name": "eos Shea Better Body Lotion, Vanilla Cashmere, 16 fl oz",
           "emoji": "🧴",
           "rank": 1,
@@ -22,6 +23,7 @@
         },
         {
           "asin": "B09V7Z4TJG",
+          "slug": "medicube",
           "name": "medicube Zero Pore Pad 2.0 Toner Pads, 70 pads",
           "emoji": "🧖",
           "rank": 2,
@@ -34,6 +36,7 @@
         },
         {
           "asin": "B074PVTPBW",
+          "slug": "mighty-patch",
           "name": "Hero Cosmetics Mighty Patch Original, 36 ct",
           "emoji": "🩹",
           "rank": 5,
@@ -46,6 +49,7 @@
         },
         {
           "asin": "B01MRH7MR4",
+          "slug": "burts-bees",
           "name": "Burt's Bees Beeswax Lip Balm, 4 tubes",
           "emoji": "🐝",
           "rank": 7,
@@ -58,6 +62,7 @@
         },
         {
           "asin": "B09W18N3GT",
+          "slug": "sol-de-janeiro",
           "name": "Sol de Janeiro Cheirosa Hair & Body Perfume Mist",
           "emoji": "🌸",
           "rank": 13,
@@ -77,6 +82,7 @@
       "products": [
         {
           "asin": "B0BZYCJK89",
+          "slug": "owala",
           "name": "Owala FreeSip Insulated Stainless Steel Water Bottle, 24 oz (Denim)",
           "emoji": "🥤",
           "rank": 1,
@@ -89,6 +95,7 @@
         },
         {
           "asin": "B0CP9YB3Q4",
+          "slug": "stanley",
           "name": "STANLEY Quencher H2.0 Tumbler with Handle and Straw, 30 oz",
           "emoji": "☕",
           "rank": 2,
@@ -101,6 +108,7 @@
         },
         {
           "asin": "B06WWRCZXX",
+          "slug": "cooling-sheets",
           "name": "Queen Size 4-Piece Cooling Sheet Set, Dark Grey",
           "emoji": "🛏️",
           "rank": 6,
@@ -113,6 +121,7 @@
         },
         {
           "asin": "B00S93EQUK",
+          "slug": "alpha-grillers",
           "name": "Alpha Grillers Digital Meat Thermometer",
           "emoji": "🌡️",
           "rank": 9,
@@ -125,6 +134,7 @@
         },
         {
           "asin": "B08616PS69",
+          "slug": "bedsure",
           "name": "Bedsure Satin Pillowcases, Queen, Set of 2",
           "emoji": "😴",
           "rank": 23,
@@ -137,6 +147,7 @@
         },
         {
           "asin": "B09D8T11YS",
+          "slug": "zulay",
           "name": "Zulay Kitchen Milk Frother Wand",
           "emoji": "🥛",
           "rank": 30,
@@ -156,6 +167,7 @@
       "products": [
         {
           "asin": "B0FQFB8FMG",
+          "slug": "airpods-pro-3",
           "name": "Apple AirPods Pro 3 Wireless Earbuds with Active Noise Cancellation",
           "emoji": "🎧",
           "rank": 2,
@@ -168,6 +180,7 @@
         },
         {
           "asin": "B0DXXYS4BJ",
+          "slug": "roku-streaming-stick",
           "name": "Roku Streaming Stick HD with Voice Remote",
           "emoji": "📺",
           "rank": 10,
@@ -180,6 +193,7 @@
         },
         {
           "asin": "B00EB4ADQW",
+          "slug": "instax-mini-film",
           "name": "FUJIFILM Instax Mini Instant Film, Twin Pack (20 photos)",
           "emoji": "📸",
           "rank": 12,
@@ -192,6 +206,7 @@
         },
         {
           "asin": "B0CTNWBT1Z",
+          "slug": "jbl-go-4",
           "name": "JBL Go 4 Portable Bluetooth Speaker",
           "emoji": "🔈",
           "rank": 13,
@@ -204,6 +219,7 @@
         },
         {
           "asin": "B0C3HCD34R",
+          "slug": "soundcore-q20i",
           "name": "Soundcore by Anker Q20i Hybrid Noise Cancelling Headphones",
           "emoji": "🎶",
           "rank": 15,
@@ -216,6 +232,7 @@
         },
         {
           "asin": "B09B8V1LZ3",
+          "slug": "echo-dot",
           "name": "Amazon Echo Dot (5th Gen) Smart Speaker",
           "emoji": "🔊",
           "rank": 28,
@@ -235,6 +252,7 @@
       "products": [
         {
           "asin": "B0DMSPF13X",
+          "slug": "tosy-magnet-pyramid",
           "name": "TOSY Magnet Pyramid Glow, 12-Piece Magnetic Fidget Toy",
           "emoji": "🔺",
           "rank": 3,
@@ -247,6 +265,7 @@
         },
         {
           "asin": "B0G2SZQS1C",
+          "slug": "lego-botanicals",
           "name": "LEGO Botanicals Rocking Plants 11506",
           "emoji": "🌿",
           "rank": 6,
@@ -259,6 +278,7 @@
         },
         {
           "asin": "B0DWGVM7RY",
+          "slug": "flip-7",
           "name": "Flip 7 Card Game (USAOPOLY)",
           "emoji": "🃏",
           "rank": 7,
@@ -271,6 +291,7 @@
         },
         {
           "asin": "B08VDDKVL5",
+          "slug": "nat-geo-stem-kit",
           "name": "National Geographic STEM Science Kit for Kids, Ages 8-12",
           "emoji": "🔬",
           "rank": 8,
@@ -283,6 +304,7 @@
         },
         {
           "asin": "B07W5QM4DP",
+          "slug": "shashibo",
           "name": "Shashibo DODECA Magnetic Puzzle Cube",
           "emoji": "🧩",
           "rank": 14,
@@ -295,6 +317,7 @@
         },
         {
           "asin": "B007GE75HY",
+          "slug": "mega-bloks",
           "name": "MEGA BLOKS First Builders Big Building Bag",
           "emoji": "🧱",
           "rank": 29,
@@ -314,6 +337,7 @@
       "products": [
         {
           "asin": "B00NTCH52W",
+          "slug": "amazon-basics-aa-batteries",
           "name": "Amazon Basics 20-Pack AA Alkaline Batteries",
           "emoji": "🔋",
           "rank": 1,
@@ -326,6 +350,7 @@
         },
         {
           "asin": "B0BBPNPZTC",
+          "slug": "dawn",
           "name": "Dawn Original Dish Soap, 38 fl oz",
           "emoji": "🫧",
           "rank": 13,
@@ -338,6 +363,7 @@
         },
         {
           "asin": "B07P5K7DQP",
+          "slug": "pure-encapsulations-magnesium",
           "name": "Pure Encapsulations Magnesium (Glycinate), 90 capsules",
           "emoji": "💊",
           "rank": 19,
@@ -350,6 +376,7 @@
         },
         {
           "asin": "B00B6A6XOK",
+          "slug": "band-aid",
           "name": "BAND-AID Flexible Fabric Adhesive Bandages, Assorted Sizes",
           "emoji": "🩺",
           "rank": 25,
@@ -362,6 +389,7 @@
         },
         {
           "asin": "B00AHAWWO0",
+          "slug": "crest-whitestrips",
           "name": "Crest 3D Whitestrips Professional Effects",
           "emoji": "😁",
           "rank": 30,
@@ -381,6 +409,7 @@
       "products": [
         {
           "asin": "B0C3ZTKRGX",
+          "slug": "tosy-led-flying-disc",
           "name": "TOSY LED Flying Disc",
           "emoji": "🥏",
           "rank": 7,
@@ -393,6 +422,7 @@
         },
         {
           "asin": "B0B4KK73NB",
+          "slug": "led-headlamp",
           "name": "Rechargeable LED Headlamp, 2-Pack",
           "emoji": "🔦",
           "rank": 8,
@@ -405,6 +435,7 @@
         },
         {
           "asin": "B01LR5S6HK",
+          "slug": "amazon-basics-dumbbells",
           "name": "Amazon Basics Neoprene Dumbbell Hand Weights",
           "emoji": "🏋️",
           "rank": 13,
@@ -417,6 +448,7 @@
         },
         {
           "asin": "B0007ZF4OA",
+          "slug": "hothands",
           "name": "HotHands Hand Warmers, 40 pairs",
           "emoji": "🧤",
           "rank": 16,
@@ -429,6 +461,7 @@
         },
         {
           "asin": "B01N0WEFQ8",
+          "slug": "walkers-razor-slim",
           "name": "Walker's Razor Slim Electronic Muffs",
           "emoji": "🔇",
           "rank": 25,
