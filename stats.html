@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Cartwise Picks: visit and click stats</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  .stats table { border-collapse: collapse; width: 100%; margin: .5rem 0 1.5rem; }
+  .stats th, .stats td { text-align: left; padding: .35rem .6rem; border-bottom: 1px solid #e3e3e3; }
+  .stats td.n { text-align: right; font-variant-numeric: tabular-nums; width: 6rem; }
+  .stats .cards3 { display: flex; gap: 1rem; flex-wrap: wrap; }
+  .stats .stat { background: #f6f6f6; border-radius: 8px; padding: .8rem 1.2rem; min-width: 10rem; }
+  .stats .stat b { display: block; font-size: 1.8rem; }
+  .stats input[type=text] { padding: .35rem .5rem; min-width: 14rem; }
+  .stats button { padding: .35rem .8rem; cursor: pointer; }
+  .muted { color: #666; }
+</style>
+</head>
+<body>
+<header class="site-header"><div class="wrap header-row">
+  <a class="brand" href="./"><span class="brand-mark">🛒</span><span>Cartwise Picks</span></a>
+</div></header>
+<main class="wrap stats">
+  <h1>Visit and click stats</h1>
+  <p class="muted">Anonymous counts from the free Abacus counter. Lifetime totals only (no per-day breakdown). Includes test visits and clicks. <button id="reload">Refresh</button> <span id="status"></span></p>
+  <div class="cards3">
+    <div class="stat">Page views<b id="pv-total">…</b></div>
+    <div class="stat">Buy on Amazon clicks<b id="ck-total">…</b></div>
+  </div>
+
+  <h2>Page views by source</h2>
+  <p class="muted">Source = utm_source from the link, otherwise the referring site's domain, otherwise "direct".</p>
+  <table id="pv-src"><thead><tr><th>Source</th><th class="n">Views</th></tr></thead><tbody></tbody></table>
+
+  <h2>Page views by campaign</h2>
+  <table id="pv-camp"><thead><tr><th>Campaign (utm_campaign)</th><th class="n">Views</th></tr></thead><tbody></tbody></table>
+
+  <h2>Buy clicks by source</h2>
+  <table id="ck-src"><thead><tr><th>Source</th><th class="n">Clicks</th></tr></thead><tbody></tbody></table>
+
+  <h2>Buy clicks by campaign</h2>
+  <table id="ck-camp"><thead><tr><th>Campaign (utm_campaign)</th><th class="n">Clicks</th></tr></thead><tbody></tbody></table>
+
+  <h2>Buy clicks by product</h2>
+  <table id="ck-prod"><thead><tr><th>Product</th><th>Slug</th><th class="n">Clicks</th><th class="n" id="prod-src-head"></th></tr></thead><tbody></tbody></table>
+
+  <h2>Look up other sources or campaigns</h2>
+  <p class="muted">Any utm_source / utm_campaign value is counted automatically. Type extra values here (comma-separated) to include them in the tables above and in the per-product source column.</p>
+  <p>Sources: <input type="text" id="extra-src" placeholder="e.g. pinterest, facebook">
+     Campaigns: <input type="text" id="extra-camp" placeholder="e.g. p05-echo-dot">
+     Product × source column: <input type="text" id="prod-src" placeholder="e.g. tiktok" style="min-width:8rem">
+     <button id="apply">Show</button></p>
+</main>
+<script>
+(function () {
+  var NS = "gameofpower16-cartwise-picks";
+  var BASE = "https://abacus.jasoncameron.dev/get/" + NS + "/";
+  var DEF_SRC = ["instagram", "tiktok", "youtube", "x", "direct", "instagram-com", "l-instagram-com", "tiktok-com", "youtube-com", "x-com", "t-co", "google-com", "cwtest"];
+  var DEF_CAMP = ["p01-owala", "p02-stanley", "p03-lego", "p04-tosy-disc", "cwtest"];
+  var LS = "cw_stats_extra_v1";
+
+  function clean(v) {
+    return String(v || "").toLowerCase().replace(/\./g, "-").replace(/[^a-z0-9_-]+/g, "-").replace(/-{2,}/g, "-").replace(/^[-_]+|[-_]+$/g, "").slice(0, 40);
+  }
+  function uniq(a) { var o = []; a.forEach(function (x) { x = clean(x); if (x && o.indexOf(x) < 0) o.push(x); }); return o; }
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]; }); }
+
+  // Abacus allows 30 requests / 10 s per IP: queue reads with spacing and retry on 429.
+  var queue = [], running = false;
+  function get(key) {
+    return new Promise(function (res) { queue.push({ key: key, res: res }); run(); });
+  }
+  function run() {
+    if (running || !queue.length) return;
+    running = true;
+    var job = queue.shift();
+    fetch(BASE + encodeURIComponent(job.key), { cache: "no-store" }).then(function (r) {
+      if (r.status === 429) { queue.unshift(job); return new Promise(function (ok) { setTimeout(ok, 3000); }).then(function () { return null; }); }
+      if (r.status === 404) return { value: 0 };
+      return r.json();
+    }).then(function (j) {
+      if (j) job.res(typeof j.value === "number" ? j.value : 0);
+    }).catch(function () { job.res(null); }).then(function () {
+      running = false; setTimeout(run, 360);
+    });
+  }
+  function fmt(v) { return v == null ? "?" : String(v); }
+
+  function fillTable(id, rows, extraCols) {
+    var tb = document.querySelector("#" + id + " tbody");
+    tb.innerHTML = rows.length ? rows.map(function (r) {
+      return "<tr>" + r.map(function (c, i) { return '<td' + (i >= r.length - (extraCols || 1) ? ' class="n"' : '') + '>' + esc(c) + '</td>'; }).join("") + "</tr>";
+    }).join("") : '<tr><td class="muted">none</td></tr>';
+  }
+  function bySource(prefix, list) {
+    return Promise.all(list.map(function (s) { return get(prefix + s).then(function (v) { return [s, v]; }); }))
+      .then(function (rows) { return rows.filter(function (r) { return r[1]; }).sort(function (a, b) { return b[1] - a[1]; }).map(function (r) { return [r[0], fmt(r[1])]; }); });
+  }
+
+  function load() {
+    var extra = {}; try { extra = JSON.parse(localStorage.getItem(LS) || "{}"); } catch (e) {}
+    var srcs = uniq(DEF_SRC.concat(extra.sources || [], (document.getElementById("extra-src").value || "").split(",")));
+    var camps = uniq(DEF_CAMP.concat(extra.campaigns || [], (document.getElementById("extra-camp").value || "").split(",")));
+    var prodSrc = clean(document.getElementById("prod-src").value || extra.prodSrc || "");
+    document.getElementById("extra-src").value = (extra.sources || []).join(", ");
+    document.getElementById("extra-camp").value = (extra.campaigns || []).join(", ");
+    if (prodSrc) document.getElementById("prod-src").value = prodSrc;
+    document.getElementById("status").textContent = "Loading…";
+
+    get("pv-total").then(function (v) { document.getElementById("pv-total").textContent = fmt(v); });
+    get("ck-total").then(function (v) { document.getElementById("ck-total").textContent = fmt(v); });
+    bySource("pv-src-", srcs).then(function (r) { fillTable("pv-src", r); });
+    bySource("pv-camp-", camps).then(function (r) { fillTable("pv-camp", r); });
+    bySource("ck-src-", srcs).then(function (r) { fillTable("ck-src", r); });
+    bySource("ck-camp-", camps).then(function (r) { fillTable("ck-camp", r); });
+    document.getElementById("prod-src-head").textContent = prodSrc ? "From " + prodSrc : "";
+
+    fetch("products.json").then(function (r) { return r.json(); }).then(function (data) {
+      var prods = [];
+      data.categories.forEach(function (c) { c.products.forEach(function (p) { prods.push(p); }); });
+      return Promise.all(prods.map(function (p) {
+        var slug = clean(p.slug);
+        return get("ck-prod-" + slug).then(function (v) {
+          if (!prodSrc) return [p.name, slug, fmt(v), ""];
+          var k = "ck-prod-" + slug + "-src-" + prodSrc; if (k.length > 64) k = k.slice(0, 64).replace(/[-_]+$/g, "");
+          return get(k).then(function (v2) { return [p.name, slug, fmt(v), fmt(v2)]; });
+        });
+      }));
+    }).then(function (rows) {
+      rows.sort(function (a, b) { return (parseInt(b[2], 10) || 0) - (parseInt(a[2], 10) || 0); });
+      fillTable("ck-prod", rows, 2);
+      document.getElementById("status").textContent = "Updated " + new Date().toLocaleString();
+    });
+  }
+  document.getElementById("apply").addEventListener("click", function () {
+    var extra = {
+      sources: uniq((document.getElementById("extra-src").value || "").split(",")),
+      campaigns: uniq((document.getElementById("extra-camp").value || "").split(",")),
+      prodSrc: clean(document.getElementById("prod-src").value)
+    };
+    try { localStorage.setItem(LS, JSON.stringify(extra)); } catch (e) {}
+    location.reload();
+  });
+  document.getElementById("reload").addEventListener("click", function () { location.reload(); });
+  load();
+})();
+<\/script>
+</body>
+</html>
