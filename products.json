@@ -1,0 +1,445 @@
+{
+  "brand": "Cartwise Picks",
+  "asOf": "2026-12-14",
+  "source": "Amazon.com Best Sellers category pages and product pages, read on 2026-12-14 (US)",
+  "categories": [
+    {
+      "slug": "beauty",
+      "name": "Beauty & Personal Care",
+      "emoji": "💄",
+      "products": [
+        {
+          "asin": "B08KT2Z93D",
+          "name": "eos Shea Better Body Lotion, Vanilla Cashmere, 16 fl oz",
+          "emoji": "🧴",
+          "rank": 1,
+          "price": "$9.97",
+          "priceSeen": "2026-12-14",
+          "rating": "4.7",
+          "ratingCount": "97,030",
+          "bought": "40K+ bought in past week",
+          "url": "https://www.amazon.com/dp/B08KT2Z93D"
+        },
+        {
+          "asin": "B09V7Z4TJG",
+          "name": "medicube Zero Pore Pad 2.0 Toner Pads, 70 pads",
+          "emoji": "🧖",
+          "rank": 2,
+          "price": "$14.60",
+          "priceSeen": "2026-12-14",
+          "rating": "4.6",
+          "ratingCount": "39,383",
+          "bought": "70K+ bought in past week",
+          "url": "https://www.amazon.com/dp/B09V7Z4TJG"
+        },
+        {
+          "asin": "B074PVTPBW",
+          "name": "Hero Cosmetics Mighty Patch Original, 36 ct",
+          "emoji": "🩹",
+          "rank": 5,
+          "price": "$10.35",
+          "priceSeen": "2026-12-14",
+          "rating": "4.6",
+          "ratingCount": "188,006",
+          "bought": "50K+ bought in past week",
+          "url": "https://www.amazon.com/dp/B074PVTPBW"
+        },
+        {
+          "asin": "B01MRH7MR4",
+          "name": "Burt's Bees Beeswax Lip Balm, 4 tubes",
+          "emoji": "🐝",
+          "rank": 7,
+          "price": "$9.84",
+          "priceSeen": "2026-12-14",
+          "rating": "4.8",
+          "ratingCount": "122,678",
+          "bought": "20K+ bought in past week",
+          "url": "https://www.amazon.com/dp/B01MRH7MR4"
+        },
+        {
+          "asin": "B09W18N3GT",
+          "name": "Sol de Janeiro Cheirosa Hair & Body Perfume Mist",
+          "emoji": "🌸",
+          "rank": 13,
+          "price": "$20.80",
+          "priceSeen": "2026-12-14",
+          "rating": "4.7",
+          "ratingCount": "53,961",
+          "bought": "9K+ bought in past week",
+          "url": "https://www.amazon.com/dp/B09W18N3GT"
+        }
+      ]
+    },
+    {
+      "slug": "home-garden",
+      "name": "Home & Kitchen",
+      "emoji": "🏠",
+      "products": [
+        {
+          "asin": "B0BZYCJK89",
+          "name": "Owala FreeSip Insulated Stainless Steel Water Bottle, 24 oz (Denim)",
+          "emoji": "🥤",
+          "rank": 1,
+          "price": "$29.99",
+          "priceSeen": "2026-12-14",
+          "rating": "4.6",
+          "ratingCount": "150,931",
+          "bought": "10K+ bought in past week",
+          "url": "https://www.amazon.com/dp/B0BZYCJK89"
+        },
+        {
+          "asin": "B0CP9YB3Q4",
+          "name": "STANLEY Quencher H2.0 Tumbler with Handle and Straw, 30 oz",
+          "emoji": "☕",
+          "rank": 2,
+          "price": "$20.00",
+          "priceSeen": "2026-12-14",
+          "rating": "4.7",
+          "ratingCount": "209,601",
+          "bought": "8K+ bought in past week",
+          "url": "https://www.amazon.com/dp/B0CP9YB3Q4"
+        },
+        {
+          "asin": "B06WWRCZXX",
+          "name": "Queen Size 4-Piece Cooling Sheet Set, Dark Grey",
+          "emoji": "🛏️",
+          "rank": 6,
+          "price": "$22.16",
+          "priceSeen": "2026-12-14",
+          "rating": "4.5",
+          "ratingCount": "467,671",
+          "bought": "3K+ bought in past week",
+          "url": "https://www.amazon.com/dp/B06WWRCZXX"
+        },
+        {
+          "asin": "B00S93EQUK",
+          "name": "Alpha Grillers Digital Meat Thermometer",
+          "emoji": "🌡️",
+          "rank": 9,
+          "price": "$12.31",
+          "priceSeen": "2026-12-14",
+          "rating": "4.8",
+          "ratingCount": "94,123",
+          "bought": "20K+ bought in past week",
+          "url": "https://www.amazon.com/dp/B00S93EQUK"
+        },
+        {
+          "asin": "B08616PS69",
+          "name": "Bedsure Satin Pillowcases, Queen, Set of 2",
+          "emoji": "😴",
+          "rank": 23,
+          "price": "$7.99",
+          "priceSeen": "2026-12-14",
+          "rating": "4.5",
+          "ratingCount": "324,612",
+          "bought": "2K+ bought in past week",
+          "url": "https://www.amazon.com/dp/B08616PS69"
+        },
+        {
+          "asin": "B09D8T11YS",
+          "name": "Zulay Kitchen Milk Frother Wand",
+          "emoji": "🥛",
+          "rank": 30,
+          "price": "$12.97",
+          "priceSeen": "2026-12-14",
+          "rating": "4.4",
+          "ratingCount": "235,635",
+          "bought": "5K+ bought in past week",
+          "url": "https://www.amazon.com/dp/B09D8T11YS"
+        }
+      ]
+    },
+    {
+      "slug": "electronics",
+      "name": "Electronics",
+      "emoji": "🔌",
+      "products": [
+        {
+          "asin": "B0FQFB8FMG",
+          "name": "Apple AirPods Pro 3 Wireless Earbuds with Active Noise Cancellation",
+          "emoji": "🎧",
+          "rank": 2,
+          "price": "$149.00",
+          "priceSeen": "2026-12-14",
+          "rating": "4.5",
+          "ratingCount": "19,713",
+          "bought": null,
+          "url": "https://www.amazon.com/dp/B0FQFB8FMG"
+        },
+        {
+          "asin": "B0DXXYS4BJ",
+          "name": "Roku Streaming Stick HD with Voice Remote",
+          "emoji": "📺",
+          "rank": 10,
+          "price": "$19.00",
+          "priceSeen": "2026-12-14",
+          "rating": "4.6",
+          "ratingCount": "27,845",
+          "bought": null,
+          "url": "https://www.amazon.com/dp/B0DXXYS4BJ"
+        },
+        {
+          "asin": "B00EB4ADQW",
+          "name": "FUJIFILM Instax Mini Instant Film, Twin Pack (20 photos)",
+          "emoji": "📸",
+          "rank": 12,
+          "price": "$14.99",
+          "priceSeen": "2026-12-14",
+          "rating": "4.8",
+          "ratingCount": "113,894",
+          "bought": null,
+          "url": "https://www.amazon.com/dp/B00EB4ADQW"
+        },
+        {
+          "asin": "B0CTNWBT1Z",
+          "name": "JBL Go 4 Portable Bluetooth Speaker",
+          "emoji": "🔈",
+          "rank": 13,
+          "price": "$34.95",
+          "priceSeen": "2026-12-14",
+          "rating": "4.7",
+          "ratingCount": "21,156",
+          "bought": null,
+          "url": "https://www.amazon.com/dp/B0CTNWBT1Z"
+        },
+        {
+          "asin": "B0C3HCD34R",
+          "name": "Soundcore by Anker Q20i Hybrid Noise Cancelling Headphones",
+          "emoji": "🎶",
+          "rank": 15,
+          "price": "$39.99",
+          "priceSeen": "2026-12-14",
+          "rating": "4.5",
+          "ratingCount": "83,622",
+          "bought": "10K+ bought in past month",
+          "url": "https://www.amazon.com/dp/B0C3HCD34R"
+        },
+        {
+          "asin": "B09B8V1LZ3",
+          "name": "Amazon Echo Dot (5th Gen) Smart Speaker",
+          "emoji": "🔊",
+          "rank": 28,
+          "price": "$39.99",
+          "priceSeen": "2026-12-14",
+          "rating": "4.7",
+          "ratingCount": "203,536",
+          "bought": null,
+          "url": "https://www.amazon.com/dp/B09B8V1LZ3"
+        }
+      ]
+    },
+    {
+      "slug": "toys-and-games",
+      "name": "Toys & Games",
+      "emoji": "🎁",
+      "products": [
+        {
+          "asin": "B0DMSPF13X",
+          "name": "TOSY Magnet Pyramid Glow, 12-Piece Magnetic Fidget Toy",
+          "emoji": "🔺",
+          "rank": 3,
+          "price": "$19.79",
+          "priceSeen": "2026-12-14",
+          "rating": "4.5",
+          "ratingCount": "10,212",
+          "bought": "20K+ bought in past week",
+          "url": "https://www.amazon.com/dp/B0DMSPF13X"
+        },
+        {
+          "asin": "B0G2SZQS1C",
+          "name": "LEGO Botanicals Rocking Plants 11506",
+          "emoji": "🌿",
+          "rank": 6,
+          "price": "$18.39",
+          "priceSeen": "2026-12-14",
+          "rating": "4.9",
+          "ratingCount": "5,769",
+          "bought": "30K+ bought in past week",
+          "url": "https://www.amazon.com/dp/B0G2SZQS1C"
+        },
+        {
+          "asin": "B0DWGVM7RY",
+          "name": "Flip 7 Card Game (USAOPOLY)",
+          "emoji": "🃏",
+          "rank": 7,
+          "price": "$6.92",
+          "priceSeen": "2026-12-14",
+          "rating": "4.9",
+          "ratingCount": "6,307",
+          "bought": "20K+ bought in past week",
+          "url": "https://www.amazon.com/dp/B0DWGVM7RY"
+        },
+        {
+          "asin": "B08VDDKVL5",
+          "name": "National Geographic STEM Science Kit for Kids, Ages 8-12",
+          "emoji": "🔬",
+          "rank": 8,
+          "price": "$14.99",
+          "priceSeen": "2026-12-14",
+          "rating": "4.7",
+          "ratingCount": "5,771",
+          "bought": "20K+ bought in past week",
+          "url": "https://www.amazon.com/dp/B08VDDKVL5"
+        },
+        {
+          "asin": "B07W5QM4DP",
+          "name": "Shashibo DODECA Magnetic Puzzle Cube",
+          "emoji": "🧩",
+          "rank": 14,
+          "price": "$16.49",
+          "priceSeen": "2026-12-14",
+          "rating": "4.6",
+          "ratingCount": "87,531",
+          "bought": "4K+ bought in past week",
+          "url": "https://www.amazon.com/dp/B07W5QM4DP"
+        },
+        {
+          "asin": "B007GE75HY",
+          "name": "MEGA BLOKS First Builders Big Building Bag",
+          "emoji": "🧱",
+          "rank": 29,
+          "price": "$12.99",
+          "priceSeen": "2026-12-14",
+          "rating": "4.8",
+          "ratingCount": "132,567",
+          "bought": "10K+ bought in past week",
+          "url": "https://www.amazon.com/dp/B007GE75HY"
+        }
+      ]
+    },
+    {
+      "slug": "hpc",
+      "name": "Health & Household",
+      "emoji": "🩺",
+      "products": [
+        {
+          "asin": "B00NTCH52W",
+          "name": "Amazon Basics 20-Pack AA Alkaline Batteries",
+          "emoji": "🔋",
+          "rank": 1,
+          "price": "$9.38",
+          "priceSeen": "2026-12-14",
+          "rating": "4.7",
+          "ratingCount": "967,962",
+          "bought": "100K+ bought in past week",
+          "url": "https://www.amazon.com/dp/B00NTCH52W"
+        },
+        {
+          "asin": "B0BBPNPZTC",
+          "name": "Dawn Original Dish Soap, 38 fl oz",
+          "emoji": "🫧",
+          "rank": 13,
+          "price": "$4.94",
+          "priceSeen": "2026-12-14",
+          "rating": "4.8",
+          "ratingCount": "157,609",
+          "bought": "20K+ bought in past week",
+          "url": "https://www.amazon.com/dp/B0BBPNPZTC"
+        },
+        {
+          "asin": "B07P5K7DQP",
+          "name": "Pure Encapsulations Magnesium (Glycinate), 90 capsules",
+          "emoji": "💊",
+          "rank": 19,
+          "price": "$27.00",
+          "priceSeen": "2026-12-14",
+          "rating": "4.7",
+          "ratingCount": "55,233",
+          "bought": "30K+ bought in past week",
+          "url": "https://www.amazon.com/dp/B07P5K7DQP"
+        },
+        {
+          "asin": "B00B6A6XOK",
+          "name": "BAND-AID Flexible Fabric Adhesive Bandages, Assorted Sizes",
+          "emoji": "🩺",
+          "rank": 25,
+          "price": "$8.97",
+          "priceSeen": "2026-12-14",
+          "rating": "4.8",
+          "ratingCount": "101,359",
+          "bought": "10K+ bought in past week",
+          "url": "https://www.amazon.com/dp/B00B6A6XOK"
+        },
+        {
+          "asin": "B00AHAWWO0",
+          "name": "Crest 3D Whitestrips Professional Effects",
+          "emoji": "😁",
+          "rank": 30,
+          "price": "$32.99",
+          "priceSeen": "2026-12-14",
+          "rating": "4.6",
+          "ratingCount": "108,032",
+          "bought": "40K+ bought in past week",
+          "url": "https://www.amazon.com/dp/B00AHAWWO0"
+        }
+      ]
+    },
+    {
+      "slug": "sporting-goods",
+      "name": "Sports & Outdoors",
+      "emoji": "⛺",
+      "products": [
+        {
+          "asin": "B0C3ZTKRGX",
+          "name": "TOSY LED Flying Disc",
+          "emoji": "🥏",
+          "rank": 7,
+          "price": "$19.99",
+          "priceSeen": "2026-12-14",
+          "rating": "4.5",
+          "ratingCount": "14,283",
+          "bought": "10K+ bought in past week",
+          "url": "https://www.amazon.com/dp/B0C3ZTKRGX"
+        },
+        {
+          "asin": "B0B4KK73NB",
+          "name": "Rechargeable LED Headlamp, 2-Pack",
+          "emoji": "🔦",
+          "rank": 8,
+          "price": "$24.99",
+          "priceSeen": "2026-12-14",
+          "rating": "4.4",
+          "ratingCount": "18,626",
+          "bought": "10K+ bought in past week",
+          "url": "https://www.amazon.com/dp/B0B4KK73NB"
+        },
+        {
+          "asin": "B01LR5S6HK",
+          "name": "Amazon Basics Neoprene Dumbbell Hand Weights",
+          "emoji": "🏋️",
+          "rank": 13,
+          "price": "$25.19",
+          "priceSeen": "2026-12-14",
+          "rating": "4.8",
+          "ratingCount": "16,016",
+          "bought": "3K+ bought in past week",
+          "url": "https://www.amazon.com/dp/B01LR5S6HK"
+        },
+        {
+          "asin": "B0007ZF4OA",
+          "name": "HotHands Hand Warmers, 40 pairs",
+          "emoji": "🧤",
+          "rank": 16,
+          "price": "$25.60",
+          "priceSeen": "2026-12-14",
+          "rating": "4.8",
+          "ratingCount": "52,970",
+          "bought": "20K+ bought in past week",
+          "url": "https://www.amazon.com/dp/B0007ZF4OA"
+        },
+        {
+          "asin": "B01N0WEFQ8",
+          "name": "Walker's Razor Slim Electronic Muffs",
+          "emoji": "🔇",
+          "rank": 25,
+          "price": "$35.07",
+          "priceSeen": "2026-12-14",
+          "rating": "4.8",
+          "ratingCount": "85,983",
+          "bought": "2K+ bought in past week",
+          "url": "https://www.amazon.com/dp/B01N0WEFQ8"
+        }
+      ]
+    }
+  ]
+}

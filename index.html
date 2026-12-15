@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cartwise Picks: top sellers on Amazon, organized</title>
+<meta name="description" content="A simple guide to what is selling best on Amazon right now, by category. Links go to Amazon.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="#top"><span class="brand-mark">🛒</span><span id="brand-name">Cartwise Picks</span></a>
+    <input id="search" type="search" placeholder="Search products" aria-label="Search products">
+  </div>
+  <nav class="wrap cat-nav" id="cat-nav" aria-label="Categories"></nav>
+</header>
+
+<div class="disclosure-bar" role="note">
+  <div class="wrap"><strong id="disclosure-text">As an Amazon Associate I earn from qualifying purchases.</strong>
+  Links below go to Amazon. Prices and rankings change, so check the Amazon page for the current price.</div>
+</div>
+<div id="preview-banner" class="preview-banner" hidden>Preview mode: set AFFILIATE_TAG in config.js before going live.</div>
+
+<main id="top" class="wrap">
+  <section class="hero">
+    <h1>What's selling best on Amazon right now</h1>
+    <p>We read Amazon's best-seller lists and pick a few standouts in each category. <span id="as-of"></span></p>
+  </section>
+  <div id="sections"></div>
+  <p id="empty" class="empty" hidden>No products match your search.</p>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong id="disclosure-footer">As an Amazon Associate I earn from qualifying purchases.</strong></p>
+    <p class="fine">This site is not affiliated with or endorsed by Amazon or any brand shown. Product names belong to their owners. Prices, ratings and rankings were read from Amazon.com on the date shown and may have changed. The price at checkout on Amazon is what applies. Some figures (such as "bought in past week") are shown as Amazon displayed them.</p>
+  </div>
+</footer>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
