@@ -67,6 +67,7 @@
     return '<article class="card"' + (slug ? ' id="' + esc(slug) + '"' : '') + ' data-name="' + esc((p.name + " " + catName).toLowerCase()) + '">' +
       '<div class="thumb" aria-hidden="true"><span class="emoji">' + esc(p.emoji || "📦") + '</span>' + (badge ? '<span class="rank">' + esc(badge) + '</span>' : '') + '</div>' +
       '<h3 class="name">' + esc(p.name) + '</h3>' +
+      (p.why ? '<p class="why">' + esc(p.why) + '</p>' : '') +
       '<a class="buy" href="' + esc(buyUrl(p)) + '" target="_blank" rel="sponsored nofollow noopener">See price on Amazon</a>' +
       '</article>';
   }
@@ -82,6 +83,7 @@
       var s = document.createElement("section");
       s.id = c.slug; s.className = "cat";
       s.innerHTML = '<h2>' + esc(c.emoji) + ' ' + esc(c.name) + '</h2>' +
+        (c.intro ? '<p class="cat-intro">' + esc(c.intro) + '</p>' : '') +
         '<p class="cat-note">Paid links: ' + esc(cfg.DISCLOSURE || "As an Amazon Associate I earn from qualifying purchases.") + '</p><div class="grid">' +
         c.products.map(function (p) { return card(p, c.name); }).join("") + '</div>';
       host.appendChild(s);

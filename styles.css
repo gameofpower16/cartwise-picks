@@ -18,6 +18,7 @@ body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Ar
 .hero p{margin:0;color:var(--muted)}
 .cat{margin:26px 0}
 .cat h2{margin:0 0 4px;font-size:1.3rem}
+.cat-intro{margin:0 0 6px;font-size:.95rem;line-height:1.45;max-width:60ch}
 .cat-note{margin:0 0 12px;font-size:.8rem;color:var(--muted)}
 .grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
 .card{scroll-margin-top:10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:6px}
@@ -27,6 +28,7 @@ body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Ar
 .emoji{font-size:3.4rem}
 .rank{position:absolute;left:8px;top:8px;background:#fff;border-radius:999px;padding:2px 8px;font-size:.72rem;font-weight:700;color:var(--brand-d);border:1px solid var(--line);max-width:calc(100% - 16px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .name{margin:4px 0 4px;font-size:.95rem;font-weight:650;line-height:1.3;min-height:2.6em}
+.why{margin:0 0 10px;font-size:.85rem;line-height:1.4;color:var(--muted)}
 .meta{font-size:.85rem}
 .rating{color:#b45309;font-weight:700}
 .muted{color:var(--muted);font-size:.8rem}

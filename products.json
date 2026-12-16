@@ -7,11 +7,13 @@
       "slug": "beauty",
       "name": "Beauty & Personal Care",
       "emoji": "💄",
+      "intro": "Small, affordable things people reorder: everyday skincare, lip care and a scent that makes an easy gift.",
       "products": [
         {
           "asin": "B08KT2Z93D",
           "slug": "eos",
           "name": "eos Shea Better Body Lotion, Vanilla Cashmere, 16 fl oz",
+          "why": "A big 16 oz bottle of rich shea body lotion with a warm vanilla scent. Good value for daily use in dry winter months.",
           "emoji": "🧴",
           "rank": 1,
           "url": "https://www.amazon.com/dp/B08KT2Z93D"
@@ -20,6 +22,7 @@
           "asin": "B09V7Z4TJG",
           "slug": "medicube",
           "name": "medicube Zero Pore Pad 2.0 Toner Pads, 70 pads",
+          "why": "Pre-soaked toner pads that make an evening skincare step quick. Popular with people who follow K-beauty routines.",
           "emoji": "🧖",
           "rank": 2,
           "url": "https://www.amazon.com/dp/B09V7Z4TJG"
@@ -28,6 +31,7 @@
           "asin": "B074PVTPBW",
           "slug": "mighty-patch",
           "name": "Hero Cosmetics Mighty Patch Original, 36 ct",
+          "why": "Hydrocolloid patches you stick on overnight. A cheap, simple add-on that a lot of people keep in their bathroom drawer.",
           "emoji": "🩹",
           "rank": 5,
           "url": "https://www.amazon.com/dp/B074PVTPBW"
@@ -36,6 +40,7 @@
           "asin": "B01MRH7MR4",
           "slug": "burts-bees",
           "name": "Burt's Bees Beeswax Lip Balm, 4 tubes",
+          "why": "A classic beeswax lip balm in a 4-pack, so you can keep one in every bag and coat pocket.",
           "emoji": "🐝",
           "rank": 7,
           "url": "https://www.amazon.com/dp/B01MRH7MR4"
@@ -44,6 +49,7 @@
           "asin": "B09W18N3GT",
           "slug": "sol-de-janeiro",
           "name": "Sol de Janeiro Cheirosa Hair & Body Perfume Mist",
+          "why": "A light hair and body mist with the brand's well-known sweet scent. An easy gift that feels a little fancy.",
           "emoji": "🌸",
           "rank": 13,
           "url": "https://www.amazon.com/dp/B09W18N3GT"
@@ -54,11 +60,13 @@
       "slug": "home-garden",
       "name": "Home & Kitchen",
       "emoji": "🏠",
+      "intro": "Kitchen and bedroom upgrades under the price of a nice dinner, plus the two water bottles everyone keeps asking about.",
       "products": [
         {
           "asin": "B0BZYCJK89",
           "slug": "owala",
           "name": "Owala FreeSip Insulated Stainless Steel Water Bottle, 24 oz (Denim)",
+          "why": "The FreeSip spout lets you sip through a straw or tip it back, and the lid locks for your bag. Fun color options too.",
           "emoji": "🥤",
           "rank": 1,
           "url": "https://www.amazon.com/dp/B0BZYCJK89"
@@ -67,6 +75,7 @@
           "asin": "B0CP9YB3Q4",
           "slug": "stanley",
           "name": "STANLEY Quencher H2.0 Tumbler with Handle and Straw, 30 oz",
+          "why": "The viral 30 oz tumbler with a handle and a straw. It fits most car cup holders and keeps drinks cold for hours.",
           "emoji": "☕",
           "rank": 2,
           "url": "https://www.amazon.com/dp/B0CP9YB3Q4"
@@ -75,6 +84,7 @@
           "asin": "B06WWRCZXX",
           "slug": "cooling-sheets",
           "name": "Queen Size 4-Piece Cooling Sheet Set, Dark Grey",
+          "why": "An affordable 4-piece queen set for people who sleep warm. A low-cost way to refresh a bed.",
           "emoji": "🛏️",
           "rank": 6,
           "url": "https://www.amazon.com/dp/B06WWRCZXX"
@@ -83,6 +93,7 @@
           "asin": "B00S93EQUK",
           "slug": "alpha-grillers",
           "name": "Alpha Grillers Digital Meat Thermometer",
+          "why": "A fast digital meat thermometer that takes the guesswork out of grilling and roasting. Great gift for whoever runs the grill.",
           "emoji": "🌡️",
           "rank": 9,
           "url": "https://www.amazon.com/dp/B00S93EQUK"
@@ -91,6 +102,7 @@
           "asin": "B08616PS69",
           "slug": "bedsure",
           "name": "Bedsure Satin Pillowcases, Queen, Set of 2",
+          "why": "Satin pillowcases at a budget price. Many people like them for a smoother feel on hair and skin.",
           "emoji": "😴",
           "rank": 23,
           "url": "https://www.amazon.com/dp/B08616PS69"
@@ -99,6 +111,7 @@
           "asin": "B09D8T11YS",
           "slug": "zulay",
           "name": "Zulay Kitchen Milk Frother Wand",
+          "why": "A battery-powered handheld frother for lattes and matcha at home, without buying a whole espresso setup.",
           "emoji": "🥛",
           "rank": 30,
           "url": "https://www.amazon.com/dp/B09D8T11YS"
@@ -109,11 +122,13 @@
       "slug": "electronics",
       "name": "Electronics",
       "emoji": "🔌",
+      "intro": "Gadgets that make good gifts at every budget, from a stocking-stuffer speaker to premium earbuds.",
       "products": [
         {
           "asin": "B0FQFB8FMG",
           "slug": "airpods-pro-3",
           "name": "Apple AirPods Pro 3 Wireless Earbuds with Active Noise Cancellation",
+          "why": "Apple's top earbuds with active noise cancellation. The easy choice for iPhone users who want premium sound.",
           "emoji": "🎧",
           "rank": 2,
           "url": "https://www.amazon.com/dp/B0FQFB8FMG"
@@ -122,6 +137,7 @@
           "asin": "B0DXXYS4BJ",
           "slug": "roku-streaming-stick",
           "name": "Roku Streaming Stick HD with Voice Remote",
+          "why": "Plug it into an older TV's HDMI port and get the main streaming apps with a voice remote. Simple setup.",
           "emoji": "📺",
           "rank": 10,
           "url": "https://www.amazon.com/dp/B0DXXYS4BJ"
@@ -130,6 +146,7 @@
           "asin": "B00EB4ADQW",
           "slug": "instax-mini-film",
           "name": "FUJIFILM Instax Mini Instant Film, Twin Pack (20 photos)",
+          "why": "Film for Instax Mini cameras, 20 shots. The gift to pair with an Instax camera, or for anyone who already has one.",
           "emoji": "📸",
           "rank": 12,
           "url": "https://www.amazon.com/dp/B00EB4ADQW"
@@ -138,6 +155,7 @@
           "asin": "B0CTNWBT1Z",
           "slug": "jbl-go-4",
           "name": "JBL Go 4 Portable Bluetooth Speaker",
+          "why": "A pocket-size, water-resistant Bluetooth speaker with a loop to clip it on. A solid stocking stuffer.",
           "emoji": "🔈",
           "rank": 13,
           "url": "https://www.amazon.com/dp/B0CTNWBT1Z"
@@ -146,6 +164,7 @@
           "asin": "B0C3HCD34R",
           "slug": "soundcore-q20i",
           "name": "Soundcore by Anker Q20i Hybrid Noise Cancelling Headphones",
+          "why": "Over-ear noise cancelling headphones at a fraction of premium prices. A strong budget pick for travel and commutes.",
           "emoji": "🎶",
           "rank": 15,
           "url": "https://www.amazon.com/dp/B0C3HCD34R"
@@ -154,6 +173,7 @@
           "asin": "B09B8V1LZ3",
           "slug": "echo-dot",
           "name": "Amazon Echo Dot (5th Gen) Smart Speaker",
+          "why": "Amazon's compact smart speaker for music, timers, weather and smart-home control. A common first smart-home device.",
           "emoji": "🔊",
           "rank": 28,
           "url": "https://www.amazon.com/dp/B09B8V1LZ3"
@@ -164,11 +184,13 @@
       "slug": "toys-and-games",
       "name": "Toys & Games",
       "emoji": "🎁",
+      "intro": "Gifts for kids and grown-ups: building sets, a quick card game and fidget toys that are hard to put down.",
       "products": [
         {
           "asin": "B0DMSPF13X",
           "slug": "tosy-magnet-pyramid",
           "name": "TOSY Magnet Pyramid Glow, 12-Piece Magnetic Fidget Toy",
+          "why": "Glowing magnetic pieces you can stack and reshape. A satisfying desk toy for teens and adults.",
           "emoji": "🔺",
           "rank": 3,
           "url": "https://www.amazon.com/dp/B0DMSPF13X"
@@ -177,6 +199,7 @@
           "asin": "B0G2SZQS1C",
           "slug": "lego-botanicals",
           "name": "LEGO Botanicals Rocking Plants 11506",
+          "why": "A small LEGO set that builds into a display plant. A nice gift for adults who like building, with no watering needed.",
           "emoji": "🌿",
           "rank": 6,
           "url": "https://www.amazon.com/dp/B0G2SZQS1C"
@@ -185,6 +208,7 @@
           "asin": "B0DWGVM7RY",
           "slug": "flip-7",
           "name": "Flip 7 Card Game (USAOPOLY)",
+          "why": "A fast, easy-to-learn card game for family nights. Rounds are short, so it works for all ages.",
           "emoji": "🃏",
           "rank": 7,
           "url": "https://www.amazon.com/dp/B0DWGVM7RY"
@@ -193,6 +217,7 @@
           "asin": "B08VDDKVL5",
           "slug": "nat-geo-stem-kit",
           "name": "National Geographic STEM Science Kit for Kids, Ages 8-12",
+          "why": "A hands-on science kit with experiments for kids 8 to 12. A screen-free gift that keeps them busy.",
           "emoji": "🔬",
           "rank": 8,
           "url": "https://www.amazon.com/dp/B08VDDKVL5"
@@ -201,6 +226,7 @@
           "asin": "B07W5QM4DP",
           "slug": "shashibo",
           "name": "Shashibo DODECA Magnetic Puzzle Cube",
+          "why": "A magnetic puzzle cube that folds into dozens of shapes. Good for fidgeters and puzzle fans of any age.",
           "emoji": "🧩",
           "rank": 14,
           "url": "https://www.amazon.com/dp/B07W5QM4DP"
@@ -209,6 +235,7 @@
           "asin": "B007GE75HY",
           "slug": "mega-bloks",
           "name": "MEGA BLOKS First Builders Big Building Bag",
+          "why": "Big, easy-to-grip blocks for toddlers just starting to build, packed in a bag that doubles as storage.",
           "emoji": "🧱",
           "rank": 29,
           "url": "https://www.amazon.com/dp/B007GE75HY"
@@ -219,11 +246,13 @@
       "slug": "hpc",
       "name": "Health & Household",
       "emoji": "🩺",
+      "intro": "Household basics worth stocking up on. These are the things you only notice when you run out.",
       "products": [
         {
           "asin": "B00NTCH52W",
           "slug": "amazon-basics-aa-batteries",
           "name": "Amazon Basics 20-Pack AA Alkaline Batteries",
+          "why": "A 20-pack of AA batteries at a low price per battery. Stock up before the holidays, when every toy needs them.",
           "emoji": "🔋",
           "rank": 1,
           "url": "https://www.amazon.com/dp/B00NTCH52W"
@@ -232,6 +261,7 @@
           "asin": "B0BBPNPZTC",
           "slug": "dawn",
           "name": "Dawn Original Dish Soap, 38 fl oz",
+          "why": "The dish soap a lot of households already use, in a large 38 oz bottle that lasts.",
           "emoji": "🫧",
           "rank": 13,
           "url": "https://www.amazon.com/dp/B0BBPNPZTC"
@@ -240,6 +270,7 @@
           "asin": "B07P5K7DQP",
           "slug": "pure-encapsulations-magnesium",
           "name": "Pure Encapsulations Magnesium (Glycinate), 90 capsules",
+          "why": "A well-known supplement brand. Magnesium glycinate is a popular form. Check with your doctor before starting any supplement.",
           "emoji": "💊",
           "rank": 19,
           "url": "https://www.amazon.com/dp/B07P5K7DQP"
@@ -248,6 +279,7 @@
           "asin": "B00B6A6XOK",
           "slug": "band-aid",
           "name": "BAND-AID Flexible Fabric Adhesive Bandages, Assorted Sizes",
+          "why": "Flexible fabric bandages in assorted sizes for the first-aid kit, the car and the gym bag.",
           "emoji": "🩺",
           "rank": 25,
           "url": "https://www.amazon.com/dp/B00B6A6XOK"
@@ -256,6 +288,7 @@
           "asin": "B00AHAWWO0",
           "slug": "crest-whitestrips",
           "name": "Crest 3D Whitestrips Professional Effects",
+          "why": "One of the best-known at-home whitening strips. Follow the directions on the box.",
           "emoji": "😁",
           "rank": 30,
           "url": "https://www.amazon.com/dp/B00AHAWWO0"
@@ -266,11 +299,13 @@
       "slug": "sporting-goods",
       "name": "Sports & Outdoors",
       "emoji": "⛺",
+      "intro": "Gear for cold mornings, backyard nights and home workouts.",
       "products": [
         {
           "asin": "B0C3ZTKRGX",
           "slug": "tosy-led-flying-disc",
           "name": "TOSY LED Flying Disc",
+          "why": "A flying disc that lights up, so the game can keep going after dark. Great for beach, park and backyard nights.",
           "emoji": "🥏",
           "rank": 7,
           "url": "https://www.amazon.com/dp/B0C3ZTKRGX"
@@ -279,6 +314,7 @@
           "asin": "B0B4KK73NB",
           "slug": "led-headlamp",
           "name": "Rechargeable LED Headlamp, 2-Pack",
+          "why": "A 2-pack of rechargeable headlamps for camping, power outages, car trouble or walking the dog at night.",
           "emoji": "🔦",
           "rank": 8,
           "url": "https://www.amazon.com/dp/B0B4KK73NB"
@@ -287,6 +323,7 @@
           "asin": "B01LR5S6HK",
           "slug": "amazon-basics-dumbbells",
           "name": "Amazon Basics Neoprene Dumbbell Hand Weights",
+          "why": "Simple neoprene-coated hand weights for home workouts. Easy to grip and they won't scratch the floor.",
           "emoji": "🏋️",
           "rank": 13,
           "url": "https://www.amazon.com/dp/B01LR5S6HK"
@@ -295,6 +332,7 @@
           "asin": "B0007ZF4OA",
           "slug": "hothands",
           "name": "HotHands Hand Warmers, 40 pairs",
+          "why": "Air-activated hand warmers, 40 pairs. Toss them in pockets and gloves for game days, hunting and cold commutes.",
           "emoji": "🧤",
           "rank": 16,
           "url": "https://www.amazon.com/dp/B0007ZF4OA"
@@ -303,6 +341,7 @@
           "asin": "B01N0WEFQ8",
           "slug": "walkers-razor-slim",
           "name": "Walker's Razor Slim Electronic Muffs",
+          "why": "Slim electronic earmuffs that block loud noise, like gunshots, while letting quieter sounds through. A practical gift for range days.",
           "emoji": "🔇",
           "rank": 25,
           "url": "https://www.amazon.com/dp/B01N0WEFQ8"
