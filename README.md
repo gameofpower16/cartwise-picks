@@ -21,14 +21,15 @@ cd /workspace/amazon-store && python3 -m http.server 8765
 ## Before going live
 1. Join Amazon Associates and get your tracking ID. Put it in config.js as AFFILIATE_TAG. The red "Preview mode" banner disappears once it's set.
 2. Pick hosting. Free option: GitHub Pages from a repo on the gameofpower16 account.
-3. Associates rules to keep in mind: keep the disclosure visible (it is in the bar under the header and the footer); don't use Amazon logos or copy Amazon product images (this site uses emoji placeholders); show prices only as "as of" a date, or link to Amazon for the current price; Amazon may require approval/qualifying sales within the first 180 days; follow Amazon's current Operating Agreement.
+3. Associates rules to keep in mind: keep the disclosure visible (it is in the bar under the header and the footer); don't use Amazon logos or copy Amazon product images (this site uses emoji placeholders); don't show prices or star ratings unless they come from Amazon's API; Amazon may require approval/qualifying sales within the first 180 days; follow Amazon's current Operating Agreement.
 4. Images: add them later through the Amazon Product Advertising API or SiteStripe image links, after your account is approved.
-5. Refresh prices and rankings: re-check products.json from Amazon's best-seller pages (the numbers are a snapshot from 2026-12-14).
+5. Refresh rankings: re-check products.json against Amazon's best-seller pages and update `asOf` (the list is a snapshot from 2026-12-14).
 
 ## Data notes
-- Prices are the price shown on Amazon.com (US) on 2026-12-14 for the default option of each listing.
-- "#N in category" is the position on that category's Best Sellers page when read.
-- The "bought in past week/month" line is shown only where Amazon displayed it on that product's own page. It is blank otherwise.
+- The site shows no prices, star ratings or "bought in past week" figures. Amazon's Associates rules only allow those when they come from Amazon's own API and are kept current, so the button sends people to Amazon to see them. Don't add them back to products.json by hand.
+- `rank` is the position on that category's Best Sellers page when read. The page shows it as a bucket ("Amazon top 10", "Amazon top 30") so gaps in the numbers don't show and it stays true longer.
+- Each category heading has a short "Paid links" note so the disclosure is visible when someone lands on a `#category` or `#product` link.
+- `privacy.html` explains the visit counter and Amazon links; `sitemap.xml` can be submitted in Google Search Console.
 
 ## Visit and click stats (anonymous counters)
 - `analytics.js` counts page views and "Buy on Amazon" clicks with the free, no-account Abacus counter API (namespace `gameofpower16-cartwise-picks`). It sends only a counter key: no cookies, no IDs, no personal data. Pings use `fetch` with `keepalive` and never block or change the Amazon links (they keep exactly one `tag=cartwisepic02-20`, and no UTM parameters are added).

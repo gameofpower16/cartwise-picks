@@ -53,22 +53,26 @@
   }
   window.addEventListener("hashchange", scrollToHash);
 
+  // Amazon only allows prices and customer ratings that come from its own API and stay current,
+  // so cards show no copied price, rating or "bought" figures. The button sends people to Amazon for those.
+  function rankLabel(r) {
+    r = Number(r);
+    if (!r) return "";
+    return r <= 10 ? "Amazon top 10" : "Amazon top " + (Math.ceil(r / 10) * 10);
+  }
+
   function card(p, catName) {
-    var meta = [];
-    if (p.rating) meta.push('<span class="rating">★ ' + esc(p.rating) + '</span>' + (p.ratingCount ? ' <span class="muted">(' + esc(p.ratingCount) + ' ratings)</span>' : ''));
-    var bought = p.bought ? '<div class="bought">' + esc(p.bought) + '</div>' : '';
-    var price = p.price ? '<div class="price">' + esc(p.price) + ' <span class="muted">as of ' + esc(fmtDate(p.priceSeen)) + '</span></div>' : '';
     var slug = productSlug(p);
+    var badge = rankLabel(p.rank);
     return '<article class="card"' + (slug ? ' id="' + esc(slug) + '"' : '') + ' data-name="' + esc((p.name + " " + catName).toLowerCase()) + '">' +
-      '<div class="thumb" aria-hidden="true"><span class="emoji">' + esc(p.emoji || "📦") + '</span><span class="rank">#' + esc(p.rank) + ' in ' + esc(catName) + '</span></div>' +
+      '<div class="thumb" aria-hidden="true"><span class="emoji">' + esc(p.emoji || "📦") + '</span>' + (badge ? '<span class="rank">' + esc(badge) + '</span>' : '') + '</div>' +
       '<h3 class="name">' + esc(p.name) + '</h3>' +
-      '<div class="meta">' + meta.join("") + '</div>' + bought + price +
-      '<a class="buy" href="' + esc(buyUrl(p)) + '" target="_blank" rel="sponsored nofollow noopener noreferrer">Buy on Amazon</a>' +
+      '<a class="buy" href="' + esc(buyUrl(p)) + '" target="_blank" rel="sponsored nofollow noopener">See price on Amazon</a>' +
       '</article>';
   }
 
   fetch("products.json").then(function (r) { return r.json(); }).then(function (data) {
-    document.getElementById("as-of").textContent = "Data read on " + fmtDate(data.asOf) + ".";
+    document.getElementById("as-of").textContent = "Best-seller lists last checked " + fmtDate(data.asOf) + ".";
     var nav = document.getElementById("cat-nav");
     var host = document.getElementById("sections");
     data.categories.forEach(function (c) {
@@ -77,7 +81,8 @@
       nav.appendChild(a);
       var s = document.createElement("section");
       s.id = c.slug; s.className = "cat";
-      s.innerHTML = '<h2>' + esc(c.emoji) + ' ' + esc(c.name) + '</h2><div class="grid">' +
+      s.innerHTML = '<h2>' + esc(c.emoji) + ' ' + esc(c.name) + '</h2>' +
+        '<p class="cat-note">Paid links: ' + esc(cfg.DISCLOSURE || "As an Amazon Associate I earn from qualifying purchases.") + '</p><div class="grid">' +
         c.products.map(function (p) { return card(p, c.name); }).join("") + '</div>';
       host.appendChild(s);
     });
